@@ -1,0 +1,7 @@
+yt-dlp
+opencv-python
+scenedetect
+rapidocr-onnxruntime
+faster-whisper
+argostranslate
+

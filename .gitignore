@@ -1,0 +1,17 @@
+.venv/
+.venv-transcribe/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.wav
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.argosmodel
+models/
+jobs/
+tessdata/
+source_subtitles/
+

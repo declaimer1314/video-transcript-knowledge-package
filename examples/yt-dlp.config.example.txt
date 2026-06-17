@@ -1,0 +1,7 @@
+--write-subs
+--write-auto-subs
+--sub-langs en.*,zh.*,zh-Hans.*,zh-CN.*
+--convert-subs srt
+--embed-metadata
+--write-info-json
+

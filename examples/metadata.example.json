@@ -1,0 +1,17 @@
+{
+  "source_video_path": "",
+  "job_name": "",
+  "title": "",
+  "channel": "",
+  "duration": "",
+  "resolution": "",
+  "audio_language": "",
+  "source_url": null,
+  "subtitle_source": null,
+  "local_transcription_model": null,
+  "calibration_status": "not_started",
+  "translation_status": "not_started",
+  "translation_language": "zh-Hans",
+  "translation_method": null,
+  "final_package_status": "not_started"
+}

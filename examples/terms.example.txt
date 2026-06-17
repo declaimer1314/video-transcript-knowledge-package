@@ -1,0 +1,13 @@
+# One term per line keeps the same term in translation.
+LLM
+RAG
+MCP
+OpenAI
+
+# Use source=target to force a preferred translation.
+agentic workflow=智能体工作流
+prompt engineering=提示工程
+few-shot=少样本
+zero-shot=零样本
+retrieval-augmented generation=检索增强生成
+context window=上下文窗口
