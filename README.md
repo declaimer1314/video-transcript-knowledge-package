@@ -1,5 +1,7 @@
 # Video Transcript Knowledge Package
 
+[中文说明](README.zh-CN.md) | English
+
 A portable Codex/Claude-style skill for turning videos into calibrated, knowledge-base-ready transcript packages.
 
 The workflow is designed for long-form technical videos, lectures, interviews, courses, and talks. It prioritizes existing source subtitles before local transcription, requires transcript calibration, and produces both English and Chinese final artifacts.
